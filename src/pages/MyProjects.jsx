@@ -3,7 +3,7 @@ import { useState, useEffect } from "react";
 import { api, getSavedUser } from "../auth";
 import "./UserPages.css";
 
-const API = "http://localhost:5000";
+const API = "https://codebuilders-api.onrender.com";
 
 export default function MyProjects() {
   const user = getSavedUser();

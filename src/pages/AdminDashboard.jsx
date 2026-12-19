@@ -2,7 +2,7 @@
 import { useState } from "react";
 import "./UserPages.css";
 
-const API = "http://localhost:5000";
+const API = "https://codebuilders-api.onrender.com";
 
 export default function AdminDashboard() {
   const [adminKey, setAdminKey] = useState("");
