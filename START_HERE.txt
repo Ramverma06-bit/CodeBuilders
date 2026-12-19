@@ -1,0 +1,40 @@
+CODEBUILDERS - ONE CONSOLIDATED PROJECT
+=======================================
+
+KEEP ONLY THIS PROJECT FOLDER:
+  CodeBuilders_Complete
+
+You do NOT need to keep or merge the older stage ZIPs/folders:
+  CodeBuilders_updated
+  CodeBuilders_all_in_one_stage
+  CodeBuilders_accounts_progress_leaderboard
+  CodeBuilders_projects_admin_certificates_stage
+
+Do not delete your old folder until you confirm this new project starts correctly.
+After that, you may delete the old extracted project folders and ZIP downloads if you want.
+This ZIP is a consolidated copy based on the latest project stage, not an incremental patch.
+
+RUN ON WINDOWS:
+1. Extract this ZIP to Downloads\CodeBuilders_Complete.
+2. Open the extracted CodeBuilders_Complete folder in File Explorer.
+3. Click the address bar, type powershell, press Enter.
+4. Run:
+     npm.cmd install
+     npm.cmd run dev:all
+5. Open http://localhost:5173/
+
+Backend health: http://localhost:5000/api/health
+Practice: http://localhost:5173/practice
+Login/register/profile/leaderboard routes are in the app.
+
+STOP:
+Press Ctrl+C in the terminal running dev:all.
+
+CURRENT PROJECT SCOPE / IMPORTANT:
+- This is a consolidated development prototype.
+- Project submission/admin APIs and certificate eligibility are prototype endpoints.
+- MySQL schema is included in database/schema.sql but the API currently uses local JSON storage; MySQL is not yet connected.
+- Hosted Judge0 execution needs a reachable provider endpoint and may need API credentials; don't put keys in GitHub.
+- Certificate eligibility is not yet a verified/downloadable certificate.
+- Admin endpoint requires CODEBUILDERS_ADMIN_KEY environment variable and X-Admin-Key header.
+- For production: connect MySQL, use secure session/token handling, configure rate limits, validate API inputs, secure admin access, and deploy backend/frontend separately as needed.

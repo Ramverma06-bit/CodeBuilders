@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+dist-ssr/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+server/.env
+
+# Local application data
+server/data.json
+server/extras.json
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Local editor files
+.vscode/
+.idea/
+.DS_Store
+*.local

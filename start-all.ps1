@@ -1,0 +1,1 @@
+npm.cmd install\nif ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }\nnpm.cmd run dev:all\n
